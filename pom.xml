@@ -136,7 +136,7 @@
       <extension>
         <groupId>io.wcm.maven</groupId>
         <artifactId>io.wcm.maven.global-build-tools</artifactId>
-        <version>38-SNAPSHOT</version>
+        <version>38</version>
       </extension>
 
       <!-- SCP support for deploying sites -->
