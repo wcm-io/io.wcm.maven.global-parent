@@ -24,6 +24,18 @@
     xsi:schemaLocation="http://maven.apache.org/changes/2.0.0 https://maven.apache.org/xsd/changes-2.0.0.xsd">
   <body>
 
+    <release version="84" date="2026-12-14">
+      <action type="update" dev="sseifert">
+        Update plugins and dependencies to latest versions.
+      </action>
+      <action type="update" dev="sseifert">
+        Set minimum Maven version to 3.9.0.
+      </action>
+      <action type="update" dev="sseifert">
+        Update to global-build-tools 38.
+      </action>
+    </release>
+
     <release version="83" date="2026-11-16">
       <action type="update" dev="sseifert">
         Update plugins and dependencies to latest versions.
