@@ -29,6 +29,9 @@
         Update plugins and dependencies to latest versions.
       </action>
       <action type="update" dev="sseifert">
+        Set minimum Maven version to 3.9.0.
+      </action>
+      <action type="update" dev="sseifert">
         Update to global-build-tools 38.
       </action>
     </release>

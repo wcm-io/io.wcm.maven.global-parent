@@ -62,7 +62,7 @@
     <java.min-version.build>21</java.min-version.build>
 
     <!-- Min. Maven version -->
-    <maven.min-version>3.8.6</maven.min-version>
+    <maven.min-version>3.9.0</maven.min-version>
 
     <!-- distribution settings -->
     <distribution.snapshotRepositoryId>sonatype-central-snapshots</distribution.snapshotRepositoryId>
